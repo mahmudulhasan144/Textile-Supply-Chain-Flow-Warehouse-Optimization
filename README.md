@@ -98,9 +98,14 @@ The analytical model is anchored in practitioner scale benchmarks from high-volu
 * **`09_Warehouse_Optimization_Analysis.xlsx`:** Evaluates four interventions—*ABC Velocity Slotting*, *Batch-Locked FIFO Governance*, *2-Hour Pre-Shift Wave Picking*, and *Staggered Dispatch Dock Appointments*—using dynamic `SUMPRODUCT` travel-distance and scenario variance formulas.
 * **`12_KPI_Calculation_and_Validation.xlsx`:** Cross-checks Excel KPI formulas against SQL outputs with zero variance and verifies 8 referential integrity rules.
 
-### C. Power BI Executive Dashboard (`03_sql_and_powerbi/`)
+### C. Power BI Executive Dashboard
 * **7-Page Visual Architecture:** Covers *Executive Overview*, *Warehouse Space Utilization*, *FIFO & Inventory Ageing*, *Production Material Feeding*, *Material Movement Analysis*, *Dispatch & Operational Efficiency*, and *Optimization Recommendations*.
-* **How to Refresh:** Open `11_Power_BI_Supply_Chain_Dashboard.pbix` in Power BI Desktop, link the Excel tables from `01_datasets/` via **Get Data -> Excel Workbook**, and apply the DAX measures documented in `11_Power_BI_Supply_Chain_Dashboard_Blueprint.pdf`.
+* **How to Refresh:** Open `11_Power_BI_Supply_Chain_Dashboard.pbix` in Power BI Desktop, link the Excel tables (`Files 02–08`) via **Get Data -> Excel Workbook**, and apply the DAX measures documented in `11_Power_BI_Supply_Chain_Dashboard_Blueprint.pdf`.
+
+#### Dashboard Visual Previews
+![Page 1 — Executive Overview](PowerBI_Page1_Executive_Overview.png)
+![Page 3 — FIFO & Inventory Ageing](PowerBI_Page3_FIFO_and_Ageing.png)
+![Page 7 — Optimization Recommendations](PowerBI_Page7_Optimization_Recommendations.png)
 
 ---
 
