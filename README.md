@@ -7,7 +7,6 @@
 
 **Author:** Md. Mahamudul Hasan  
 **Practitioner Context:** Senior Executive — Textile Warehouse Operations (M.N Dyeing, Printing and Washing Mills Ltd.)  
-**Target Academic Alignment:** Erasmus Mundus Joint Master in Maritime, Freight, Logistics & Supply Chain Engineering (**M-FLEET**)
 
 ---
 
